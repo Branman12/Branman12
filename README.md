@@ -1,7 +1,8 @@
 ![Queen of Cities](banner.jpg)
 
 <h1 align="center">🏛️ Queen of Cities</h1>
-<p align="center"><b>A strategy game where you rule the Roman Empire from its greatest city, Constantinople.</b></p>
+<p align="center"><b>Rebuild Rome. Rule the world.</b></p>
+<p align="center">A Roman empire strategy game, ruled from the walls of Constantinople.</p>
 
 ---
 
